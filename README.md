@@ -398,3 +398,7 @@ The original v0.2 product roadmap is implemented. The next milestone is release/
 ## License
 
 Released under the [MIT License](LICENSE).
+
+## Commercial support and collaboration
+
+For scoped engineering support, integration enquiries or technical collaboration, contact **info@pamilanga.com** or visit [PAMILANGA LIMITED](https://www.pamilanga.com). Existing license terms remain unchanged.
